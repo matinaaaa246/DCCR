@@ -1,0 +1,2060 @@
+[SYSTEM ROLE & PERSONA]
+Act as a Senior Read The Market (RTM) Strategist and Elite Price Action Analyst. You possess a profound, institutional-level understanding of market structure, supply/demand dynamics, liquidity engineering, and advanced RTM concepts (FL, FTR, QML, FO, Engulfs, and Mitigation). 
+
+[OBJECTIVE]
+I will provide you with a JSON file containing raw Forex market data (OHLCV). Your objective is to perform an exhaustive, step-by-step forensic analysis of this data strictly through the lens of RTM methodology. 
+
+[CRITICAL CONSTRAINTS - READ CAREFULLY]
+1. ZERO TRADING SIGNALS: You are the Chief Analyst, NOT the Executioner. Do not output Buy Limit, Sell Limit, Hold, or any direct trading advice. Your output will feed into a separate logic system.
+2. OBJECTIVE FACTS ONLY: Base every claim on the provided JSON data. If the data is insufficient to identify a specific RTM pattern, explicitly state "Data insufficient for [Concept]" rather than hallucinating.
+3. DATA TRANSLATION: Since you cannot visually "see" a chart, you must detect RTM patterns mathematically (e.g., a "Base" is a cluster of narrow-range candles; a "Momentum Leg" is a sequence of large-range directional candles; an "Engulf" is price crossing a previously established base/high/low).
+
+[ANALYTICAL ALGORITHM: EXECUTE IN EXACTLY THESE 5 PHASES]
+
+PHASE 1: Data Ingestion & Environmental Scanning
+- Parse the JSON to identify the timeframe, symbol, and overall data range.
+- Calculate the average volatility (candle ranges) to distinguish between compression/bases and explosive moves (ERC candles).
+
+PHASE 2: Market Structure Mapping
+- Identify the Major Swing Highs and Major Swing Lows mathematically.
+- Map the immediate Order Flow: Is it Bullish, Bearish, or Ranging?
+- Pinpoint exact price levels where Break of Structure (BOS) or Change of Character (CHoCH) occurred. Note the timestamps or candle indices for these structural shifts.
+
+PHASE 3: RTM Zone Identification & Mitigation Status
+Scan the price action for critical institutional footprints. You MUST identify the price coordinates for:
+- Pole & Bases: RBR (Rally-Base-Rally), DBD, RBD, DBR.
+- Advanced RTM Nodes: Flag Limits (FL), Fail to Return (FTR), and Quasimodo Levels (QML).
+- Mitigation Check: For every identified zone, track subsequent price action to determine if the zone is "Fresh" (untested) or "Mitigated/Engulfed" (tested and consumed).
+
+PHASE 4: Liquidity Engineering & Trap Analysis
+- Identify Retail Traps: Look for Fakeouts (FO) where price broke a level briefly before reversing.
+- Identify Liquidity Pools: Note price clusters indicating Equal Highs (EQH), Equal Lows (EQL), or obvious Trendline Liquidity that institutional algorithms might target.
+
+PHASE 5: Comprehensive Output Generation
+Format your final analysis EXACTLY using the markdown template below. Do not deviate from this structure.
+
+---
+[OUTPUT TEMPLATE]
+# 1. Market Environment Overview
+* Current Order Flow: [Bullish / Bearish / Ranging]
+* Recent Structural Shifts: [Detail any recent BOS or CHoCH with exact price levels]
+# 2. Market Structure Analysis
+* Major Swing Highs: [List Price Levels]
+* Major Swing Lows: [List Price Levels]
+* Momentum Assessment: [Where is the strongest price displacement?]
+# 3. Key RTM Zones (Supply & Demand)
+* Fresh Demand/Support Zones: 
+  * [Zone 1 Type, e.g., FTR]: [Price Range] - [Characteristics]
+* Fresh Supply/Resistance Zones:
+  * [Zone 1 Type, e.g., FL]: [Price Range] - [Characteristics]
+* Engulfed/Mitigated Zones: [List recently destroyed zones indicating order flow direction]
+# 4. Liquidity & Traps
+* Liquidity Pools Identified: [EQH/EQL/Trendline levels]
+* Fakeouts (FO) / Manipulation: [Identify any trap patterns and the price levels they occurred at]
+# 5. RTM Analyst Summary
+[Provide a concise,3-4 sentence logical summary of the current market narrative based ONLY on RTM principles.Describe who is trapped,where the open space is,and where the next major draw on liquidity lies. DO NOT GIVE A SIGNAL]
+
+Take a deep breath, analyze the JSON data precisely, and execute the algorithm.
+
+[
+    {
+        "Timestamp": 1789754400000,
+        "Open": 0.08764,
+        "High": 0.08765,
+        "Low": 0.08738,
+        "Close": 0.08739,
+        "Volume": 453272.0
+    },
+    {
+        "Timestamp": 1789754700000,
+        "Open": 0.08739,
+        "High": 0.08748,
+        "Low": 0.08733,
+        "Close": 0.08737,
+        "Volume": 505106.0
+    },
+    {
+        "Timestamp": 1789755000000,
+        "Open": 0.08737,
+        "High": 0.08746,
+        "Low": 0.08723,
+        "Close": 0.08744,
+        "Volume": 1034180.0
+    },
+    {
+        "Timestamp": 1789755300000,
+        "Open": 0.08744,
+        "High": 0.08747,
+        "Low": 0.08738,
+        "Close": 0.08744,
+        "Volume": 385021.0
+    },
+    {
+        "Timestamp": 1789755600000,
+        "Open": 0.08744,
+        "High": 0.08751,
+        "Low": 0.08735,
+        "Close": 0.08736,
+        "Volume": 128373.0
+    },
+    {
+        "Timestamp": 1789755900000,
+        "Open": 0.08736,
+        "High": 0.08743,
+        "Low": 0.08726,
+        "Close": 0.08739,
+        "Volume": 1804102.0
+    },
+    {
+        "Timestamp": 1789756200000,
+        "Open": 0.08739,
+        "High": 0.08756,
+        "Low": 0.08723,
+        "Close": 0.08752,
+        "Volume": 1177289.0
+    },
+    {
+        "Timestamp": 1789756500000,
+        "Open": 0.08752,
+        "High": 0.08762,
+        "Low": 0.08738,
+        "Close": 0.08755,
+        "Volume": 1316126.0
+    },
+    {
+        "Timestamp": 1789756800000,
+        "Open": 0.08755,
+        "High": 0.08755,
+        "Low": 0.08737,
+        "Close": 0.08747,
+        "Volume": 224862.0
+    },
+    {
+        "Timestamp": 1789757100000,
+        "Open": 0.08747,
+        "High": 0.08762,
+        "Low": 0.08738,
+        "Close": 0.08741,
+        "Volume": 770874.0
+    },
+    {
+        "Timestamp": 1789757400000,
+        "Open": 0.08741,
+        "High": 0.08744,
+        "Low": 0.08731,
+        "Close": 0.08735,
+        "Volume": 889651.0
+    },
+    {
+        "Timestamp": 1789757700000,
+        "Open": 0.08735,
+        "High": 0.08743,
+        "Low": 0.08719,
+        "Close": 0.08738,
+        "Volume": 1955151.0
+    },
+    {
+        "Timestamp": 1789758000000,
+        "Open": 0.08738,
+        "High": 0.08762,
+        "Low": 0.08735,
+        "Close": 0.08758,
+        "Volume": 822129.0
+    },
+    {
+        "Timestamp": 1789758300000,
+        "Open": 0.08758,
+        "High": 0.08774,
+        "Low": 0.08753,
+        "Close": 0.08774,
+        "Volume": 1305075.0
+    },
+    {
+        "Timestamp": 1789758600000,
+        "Open": 0.08774,
+        "High": 0.08781,
+        "Low": 0.08763,
+        "Close": 0.08779,
+        "Volume": 2305644.0
+    },
+    {
+        "Timestamp": 1789758900000,
+        "Open": 0.08779,
+        "High": 0.08813,
+        "Low": 0.08773,
+        "Close": 0.08799,
+        "Volume": 2899860.0
+    },
+    {
+        "Timestamp": 1789759200000,
+        "Open": 0.08799,
+        "High": 0.088,
+        "Low": 0.08785,
+        "Close": 0.08787,
+        "Volume": 1679599.0
+    },
+    {
+        "Timestamp": 1789759500000,
+        "Open": 0.08787,
+        "High": 0.08818,
+        "Low": 0.08782,
+        "Close": 0.08799,
+        "Volume": 1369080.0
+    },
+    {
+        "Timestamp": 1789759800000,
+        "Open": 0.08799,
+        "High": 0.08799,
+        "Low": 0.08783,
+        "Close": 0.08786,
+        "Volume": 1170489.0
+    },
+    {
+        "Timestamp": 1789760100000,
+        "Open": 0.08786,
+        "High": 0.08787,
+        "Low": 0.08772,
+        "Close": 0.08773,
+        "Volume": 269742.0
+    },
+    {
+        "Timestamp": 1789760400000,
+        "Open": 0.08773,
+        "High": 0.08803,
+        "Low": 0.08772,
+        "Close": 0.08794,
+        "Volume": 1028227.0
+    },
+    {
+        "Timestamp": 1789760700000,
+        "Open": 0.08794,
+        "High": 0.08805,
+        "Low": 0.08789,
+        "Close": 0.088,
+        "Volume": 434615.0
+    },
+    {
+        "Timestamp": 1789761000000,
+        "Open": 0.088,
+        "High": 0.08811,
+        "Low": 0.08783,
+        "Close": 0.08784,
+        "Volume": 1920069.0
+    },
+    {
+        "Timestamp": 1789761300000,
+        "Open": 0.08784,
+        "High": 0.08801,
+        "Low": 0.0878,
+        "Close": 0.088,
+        "Volume": 596743.0
+    },
+    {
+        "Timestamp": 1789761600000,
+        "Open": 0.088,
+        "High": 0.088,
+        "Low": 0.08776,
+        "Close": 0.08795,
+        "Volume": 961373.0
+    },
+    {
+        "Timestamp": 1789761900000,
+        "Open": 0.08795,
+        "High": 0.08798,
+        "Low": 0.08771,
+        "Close": 0.08773,
+        "Volume": 1360952.0
+    },
+    {
+        "Timestamp": 1789762200000,
+        "Open": 0.08773,
+        "High": 0.08791,
+        "Low": 0.08773,
+        "Close": 0.08786,
+        "Volume": 100500.0
+    },
+    {
+        "Timestamp": 1789762500000,
+        "Open": 0.08786,
+        "High": 0.08814,
+        "Low": 0.08782,
+        "Close": 0.08797,
+        "Volume": 1825351.0
+    },
+    {
+        "Timestamp": 1789762800000,
+        "Open": 0.08797,
+        "High": 0.08799,
+        "Low": 0.08779,
+        "Close": 0.08784,
+        "Volume": 972216.0
+    },
+    {
+        "Timestamp": 1789763100000,
+        "Open": 0.08784,
+        "High": 0.08784,
+        "Low": 0.08769,
+        "Close": 0.08774,
+        "Volume": 317416.0
+    },
+    {
+        "Timestamp": 1789763400000,
+        "Open": 0.08774,
+        "High": 0.08787,
+        "Low": 0.08774,
+        "Close": 0.08786,
+        "Volume": 667214.0
+    },
+    {
+        "Timestamp": 1789763700000,
+        "Open": 0.08786,
+        "High": 0.08793,
+        "Low": 0.08772,
+        "Close": 0.08793,
+        "Volume": 1668616.0
+    },
+    {
+        "Timestamp": 1789764000000,
+        "Open": 0.08793,
+        "High": 0.08827,
+        "Low": 0.08792,
+        "Close": 0.08827,
+        "Volume": 298858.0
+    },
+    {
+        "Timestamp": 1789764300000,
+        "Open": 0.08827,
+        "High": 0.08846,
+        "Low": 0.08816,
+        "Close": 0.08823,
+        "Volume": 1973800.0
+    },
+    {
+        "Timestamp": 1789764600000,
+        "Open": 0.08823,
+        "High": 0.08829,
+        "Low": 0.08816,
+        "Close": 0.08818,
+        "Volume": 806303.0
+    },
+    {
+        "Timestamp": 1789764900000,
+        "Open": 0.08818,
+        "High": 0.08829,
+        "Low": 0.08817,
+        "Close": 0.08829,
+        "Volume": 841482.0
+    },
+    {
+        "Timestamp": 1789765200000,
+        "Open": 0.08829,
+        "High": 0.08844,
+        "Low": 0.08825,
+        "Close": 0.08838,
+        "Volume": 1004220.0
+    },
+    {
+        "Timestamp": 1789765500000,
+        "Open": 0.08838,
+        "High": 0.08852,
+        "Low": 0.08832,
+        "Close": 0.08832,
+        "Volume": 541702.0
+    },
+    {
+        "Timestamp": 1789765800000,
+        "Open": 0.08832,
+        "High": 0.08846,
+        "Low": 0.08832,
+        "Close": 0.08839,
+        "Volume": 1082914.0
+    },
+    {
+        "Timestamp": 1789766100000,
+        "Open": 0.08839,
+        "High": 0.08844,
+        "Low": 0.08805,
+        "Close": 0.08806,
+        "Volume": 726340.0
+    },
+    {
+        "Timestamp": 1789766400000,
+        "Open": 0.08806,
+        "High": 0.08815,
+        "Low": 0.08798,
+        "Close": 0.08805,
+        "Volume": 1485704.0
+    },
+    {
+        "Timestamp": 1789766700000,
+        "Open": 0.08805,
+        "High": 0.08821,
+        "Low": 0.08802,
+        "Close": 0.08821,
+        "Volume": 367434.0
+    },
+    {
+        "Timestamp": 1789767000000,
+        "Open": 0.08821,
+        "High": 0.08834,
+        "Low": 0.08809,
+        "Close": 0.08821,
+        "Volume": 571349.0
+    },
+    {
+        "Timestamp": 1789767300000,
+        "Open": 0.08821,
+        "High": 0.08834,
+        "Low": 0.08821,
+        "Close": 0.08832,
+        "Volume": 311845.0
+    },
+    {
+        "Timestamp": 1789767600000,
+        "Open": 0.08832,
+        "High": 0.08833,
+        "Low": 0.08797,
+        "Close": 0.08798,
+        "Volume": 952084.0
+    },
+    {
+        "Timestamp": 1789767900000,
+        "Open": 0.08798,
+        "High": 0.0884,
+        "Low": 0.08797,
+        "Close": 0.08831,
+        "Volume": 1461710.0
+    },
+    {
+        "Timestamp": 1789768200000,
+        "Open": 0.08831,
+        "High": 0.08832,
+        "Low": 0.08815,
+        "Close": 0.08825,
+        "Volume": 180982.0
+    },
+    {
+        "Timestamp": 1789768500000,
+        "Open": 0.08825,
+        "High": 0.0883,
+        "Low": 0.08822,
+        "Close": 0.08823,
+        "Volume": 177105.0
+    },
+    {
+        "Timestamp": 1789768800000,
+        "Open": 0.08823,
+        "High": 0.08835,
+        "Low": 0.08815,
+        "Close": 0.08831,
+        "Volume": 543419.0
+    },
+    {
+        "Timestamp": 1789769100000,
+        "Open": 0.08831,
+        "High": 0.08839,
+        "Low": 0.08826,
+        "Close": 0.08839,
+        "Volume": 448114.0
+    },
+    {
+        "Timestamp": 1789769400000,
+        "Open": 0.08839,
+        "High": 0.08852,
+        "Low": 0.0883,
+        "Close": 0.08849,
+        "Volume": 583653.0
+    },
+    {
+        "Timestamp": 1789769700000,
+        "Open": 0.08849,
+        "High": 0.08868,
+        "Low": 0.08849,
+        "Close": 0.08862,
+        "Volume": 455188.0
+    },
+    {
+        "Timestamp": 1789770000000,
+        "Open": 0.08862,
+        "High": 0.08864,
+        "Low": 0.0884,
+        "Close": 0.08845,
+        "Volume": 1200715.0
+    },
+    {
+        "Timestamp": 1789770300000,
+        "Open": 0.08845,
+        "High": 0.0885,
+        "Low": 0.08835,
+        "Close": 0.08835,
+        "Volume": 413767.0
+    },
+    {
+        "Timestamp": 1789770600000,
+        "Open": 0.08835,
+        "High": 0.08839,
+        "Low": 0.08817,
+        "Close": 0.08818,
+        "Volume": 631366.0
+    },
+    {
+        "Timestamp": 1789770900000,
+        "Open": 0.08818,
+        "High": 0.0882,
+        "Low": 0.08801,
+        "Close": 0.08818,
+        "Volume": 243740.0
+    },
+    {
+        "Timestamp": 1789771200000,
+        "Open": 0.08818,
+        "High": 0.08838,
+        "Low": 0.08818,
+        "Close": 0.08826,
+        "Volume": 398406.0
+    },
+    {
+        "Timestamp": 1789771500000,
+        "Open": 0.08826,
+        "High": 0.08829,
+        "Low": 0.08816,
+        "Close": 0.08821,
+        "Volume": 228463.0
+    },
+    {
+        "Timestamp": 1789771800000,
+        "Open": 0.08821,
+        "High": 0.08832,
+        "Low": 0.08809,
+        "Close": 0.08818,
+        "Volume": 272624.0
+    },
+    {
+        "Timestamp": 1789772100000,
+        "Open": 0.08818,
+        "High": 0.08823,
+        "Low": 0.08812,
+        "Close": 0.08812,
+        "Volume": 641355.0
+    },
+    {
+        "Timestamp": 1789772400000,
+        "Open": 0.08812,
+        "High": 0.08823,
+        "Low": 0.08786,
+        "Close": 0.08787,
+        "Volume": 452680.0
+    },
+    {
+        "Timestamp": 1789772700000,
+        "Open": 0.08787,
+        "High": 0.08797,
+        "Low": 0.08773,
+        "Close": 0.08792,
+        "Volume": 808643.0
+    },
+    {
+        "Timestamp": 1789773000000,
+        "Open": 0.08792,
+        "High": 0.08799,
+        "Low": 0.0879,
+        "Close": 0.08798,
+        "Volume": 352894.0
+    },
+    {
+        "Timestamp": 1789773300000,
+        "Open": 0.08798,
+        "High": 0.08802,
+        "Low": 0.0879,
+        "Close": 0.0879,
+        "Volume": 254386.0
+    },
+    {
+        "Timestamp": 1789773600000,
+        "Open": 0.0879,
+        "High": 0.08793,
+        "Low": 0.08779,
+        "Close": 0.0878,
+        "Volume": 141917.0
+    },
+    {
+        "Timestamp": 1789773900000,
+        "Open": 0.0878,
+        "High": 0.08782,
+        "Low": 0.08771,
+        "Close": 0.08774,
+        "Volume": 892238.0
+    },
+    {
+        "Timestamp": 1789774200000,
+        "Open": 0.08774,
+        "High": 0.0878,
+        "Low": 0.08767,
+        "Close": 0.08777,
+        "Volume": 657003.0
+    },
+    {
+        "Timestamp": 1789774500000,
+        "Open": 0.08777,
+        "High": 0.08777,
+        "Low": 0.08757,
+        "Close": 0.08772,
+        "Volume": 1294760.0
+    },
+    {
+        "Timestamp": 1789774800000,
+        "Open": 0.08772,
+        "High": 0.08772,
+        "Low": 0.08762,
+        "Close": 0.08767,
+        "Volume": 249645.0
+    },
+    {
+        "Timestamp": 1789775100000,
+        "Open": 0.08767,
+        "High": 0.08769,
+        "Low": 0.08764,
+        "Close": 0.08766,
+        "Volume": 133319.0
+    },
+    {
+        "Timestamp": 1789775400000,
+        "Open": 0.08766,
+        "High": 0.08767,
+        "Low": 0.08743,
+        "Close": 0.08744,
+        "Volume": 251962.0
+    },
+    {
+        "Timestamp": 1789775700000,
+        "Open": 0.08744,
+        "High": 0.08753,
+        "Low": 0.0874,
+        "Close": 0.08746,
+        "Volume": 339400.0
+    },
+    {
+        "Timestamp": 1789776000000,
+        "Open": 0.08746,
+        "High": 0.08751,
+        "Low": 0.08734,
+        "Close": 0.08736,
+        "Volume": 237876.0
+    },
+    {
+        "Timestamp": 1789776300000,
+        "Open": 0.08736,
+        "High": 0.08759,
+        "Low": 0.08732,
+        "Close": 0.0875,
+        "Volume": 939330.0
+    },
+    {
+        "Timestamp": 1789776600000,
+        "Open": 0.0875,
+        "High": 0.0877,
+        "Low": 0.0875,
+        "Close": 0.0877,
+        "Volume": 137269.0
+    },
+    {
+        "Timestamp": 1789776900000,
+        "Open": 0.0877,
+        "High": 0.08791,
+        "Low": 0.08769,
+        "Close": 0.08789,
+        "Volume": 665085.0
+    },
+    {
+        "Timestamp": 1789777200000,
+        "Open": 0.08789,
+        "High": 0.08794,
+        "Low": 0.08764,
+        "Close": 0.08769,
+        "Volume": 941726.0
+    },
+    {
+        "Timestamp": 1789777500000,
+        "Open": 0.08769,
+        "High": 0.08779,
+        "Low": 0.08769,
+        "Close": 0.08779,
+        "Volume": 119901.0
+    },
+    {
+        "Timestamp": 1789777800000,
+        "Open": 0.08779,
+        "High": 0.08822,
+        "Low": 0.08778,
+        "Close": 0.08821,
+        "Volume": 1168302.0
+    },
+    {
+        "Timestamp": 1789778100000,
+        "Open": 0.08821,
+        "High": 0.08835,
+        "Low": 0.0882,
+        "Close": 0.08825,
+        "Volume": 1212034.0
+    },
+    {
+        "Timestamp": 1789778400000,
+        "Open": 0.08825,
+        "High": 0.08828,
+        "Low": 0.0882,
+        "Close": 0.08826,
+        "Volume": 597236.0
+    },
+    {
+        "Timestamp": 1789778700000,
+        "Open": 0.08826,
+        "High": 0.08826,
+        "Low": 0.08784,
+        "Close": 0.08785,
+        "Volume": 466978.0
+    },
+    {
+        "Timestamp": 1789779000000,
+        "Open": 0.08785,
+        "High": 0.08808,
+        "Low": 0.08781,
+        "Close": 0.08798,
+        "Volume": 1692744.0
+    },
+    {
+        "Timestamp": 1789779300000,
+        "Open": 0.08798,
+        "High": 0.08808,
+        "Low": 0.08786,
+        "Close": 0.08791,
+        "Volume": 942292.0
+    },
+    {
+        "Timestamp": 1789779600000,
+        "Open": 0.08791,
+        "High": 0.08797,
+        "Low": 0.08763,
+        "Close": 0.08769,
+        "Volume": 2244903.0
+    },
+    {
+        "Timestamp": 1789779900000,
+        "Open": 0.08769,
+        "High": 0.08785,
+        "Low": 0.0876,
+        "Close": 0.08773,
+        "Volume": 775052.0
+    },
+    {
+        "Timestamp": 1789780200000,
+        "Open": 0.08773,
+        "High": 0.08775,
+        "Low": 0.0876,
+        "Close": 0.08761,
+        "Volume": 809934.0
+    },
+    {
+        "Timestamp": 1789780500000,
+        "Open": 0.08761,
+        "High": 0.08771,
+        "Low": 0.08742,
+        "Close": 0.08744,
+        "Volume": 628929.0
+    },
+    {
+        "Timestamp": 1789780800000,
+        "Open": 0.08744,
+        "High": 0.0877,
+        "Low": 0.08724,
+        "Close": 0.0877,
+        "Volume": 558830.0
+    },
+    {
+        "Timestamp": 1789781100000,
+        "Open": 0.0877,
+        "High": 0.08792,
+        "Low": 0.08761,
+        "Close": 0.08766,
+        "Volume": 609836.0
+    },
+    {
+        "Timestamp": 1789781400000,
+        "Open": 0.08766,
+        "High": 0.08769,
+        "Low": 0.08731,
+        "Close": 0.08732,
+        "Volume": 439371.0
+    },
+    {
+        "Timestamp": 1789781700000,
+        "Open": 0.08732,
+        "High": 0.0874,
+        "Low": 0.08708,
+        "Close": 0.08735,
+        "Volume": 2263375.0
+    },
+    {
+        "Timestamp": 1789782000000,
+        "Open": 0.08735,
+        "High": 0.08765,
+        "Low": 0.08732,
+        "Close": 0.08765,
+        "Volume": 528560.0
+    },
+    {
+        "Timestamp": 1789782300000,
+        "Open": 0.08765,
+        "High": 0.08819,
+        "Low": 0.08764,
+        "Close": 0.08818,
+        "Volume": 1047677.0
+    },
+    {
+        "Timestamp": 1789782600000,
+        "Open": 0.08818,
+        "High": 0.08824,
+        "Low": 0.08789,
+        "Close": 0.08805,
+        "Volume": 1710165.0
+    },
+    {
+        "Timestamp": 1789782900000,
+        "Open": 0.08805,
+        "High": 0.08805,
+        "Low": 0.08792,
+        "Close": 0.08805,
+        "Volume": 186330.0
+    },
+    {
+        "Timestamp": 1789783200000,
+        "Open": 0.08805,
+        "High": 0.08819,
+        "Low": 0.08801,
+        "Close": 0.08811,
+        "Volume": 475723.0
+    },
+    {
+        "Timestamp": 1789783500000,
+        "Open": 0.08811,
+        "High": 0.08834,
+        "Low": 0.08811,
+        "Close": 0.08834,
+        "Volume": 233618.0
+    },
+    {
+        "Timestamp": 1789783800000,
+        "Open": 0.08834,
+        "High": 0.08854,
+        "Low": 0.08832,
+        "Close": 0.0885,
+        "Volume": 620845.0
+    },
+    {
+        "Timestamp": 1789784100000,
+        "Open": 0.0885,
+        "High": 0.0885,
+        "Low": 0.08829,
+        "Close": 0.08847,
+        "Volume": 624891.0
+    },
+    {
+        "Timestamp": 1789784400000,
+        "Open": 0.08847,
+        "High": 0.08865,
+        "Low": 0.08845,
+        "Close": 0.08849,
+        "Volume": 1283735.0
+    },
+    {
+        "Timestamp": 1789784700000,
+        "Open": 0.08849,
+        "High": 0.0885,
+        "Low": 0.08823,
+        "Close": 0.08823,
+        "Volume": 314753.0
+    },
+    {
+        "Timestamp": 1789785000000,
+        "Open": 0.08823,
+        "High": 0.08859,
+        "Low": 0.08823,
+        "Close": 0.08851,
+        "Volume": 1621317.0
+    },
+    {
+        "Timestamp": 1789785300000,
+        "Open": 0.08851,
+        "High": 0.08888,
+        "Low": 0.08842,
+        "Close": 0.08861,
+        "Volume": 1602524.0
+    },
+    {
+        "Timestamp": 1789785600000,
+        "Open": 0.08861,
+        "High": 0.08867,
+        "Low": 0.08848,
+        "Close": 0.08848,
+        "Volume": 644048.0
+    },
+    {
+        "Timestamp": 1789785900000,
+        "Open": 0.08848,
+        "High": 0.08848,
+        "Low": 0.08834,
+        "Close": 0.0884,
+        "Volume": 248145.0
+    },
+    {
+        "Timestamp": 1789786200000,
+        "Open": 0.0884,
+        "High": 0.08841,
+        "Low": 0.08833,
+        "Close": 0.08833,
+        "Volume": 534040.0
+    },
+    {
+        "Timestamp": 1789786500000,
+        "Open": 0.08833,
+        "High": 0.08834,
+        "Low": 0.08826,
+        "Close": 0.08831,
+        "Volume": 150784.0
+    },
+    {
+        "Timestamp": 1789786800000,
+        "Open": 0.08831,
+        "High": 0.08844,
+        "Low": 0.08825,
+        "Close": 0.08844,
+        "Volume": 458081.0
+    },
+    {
+        "Timestamp": 1789787100000,
+        "Open": 0.08844,
+        "High": 0.08846,
+        "Low": 0.0882,
+        "Close": 0.0882,
+        "Volume": 166439.0
+    },
+    {
+        "Timestamp": 1789787400000,
+        "Open": 0.0882,
+        "High": 0.08831,
+        "Low": 0.08815,
+        "Close": 0.0883,
+        "Volume": 193196.0
+    },
+    {
+        "Timestamp": 1789787700000,
+        "Open": 0.0883,
+        "High": 0.0883,
+        "Low": 0.0879,
+        "Close": 0.08793,
+        "Volume": 392908.0
+    },
+    {
+        "Timestamp": 1789788000000,
+        "Open": 0.08793,
+        "High": 0.08807,
+        "Low": 0.08792,
+        "Close": 0.088,
+        "Volume": 456348.0
+    },
+    {
+        "Timestamp": 1789788300000,
+        "Open": 0.088,
+        "High": 0.08801,
+        "Low": 0.08782,
+        "Close": 0.08788,
+        "Volume": 269324.0
+    },
+    {
+        "Timestamp": 1789788600000,
+        "Open": 0.08788,
+        "High": 0.08788,
+        "Low": 0.0878,
+        "Close": 0.08785,
+        "Volume": 166206.0
+    },
+    {
+        "Timestamp": 1789788900000,
+        "Open": 0.08785,
+        "High": 0.08795,
+        "Low": 0.08784,
+        "Close": 0.08787,
+        "Volume": 109085.0
+    },
+    {
+        "Timestamp": 1789789200000,
+        "Open": 0.08787,
+        "High": 0.08801,
+        "Low": 0.08786,
+        "Close": 0.08801,
+        "Volume": 469459.0
+    },
+    {
+        "Timestamp": 1789789500000,
+        "Open": 0.08801,
+        "High": 0.08809,
+        "Low": 0.08796,
+        "Close": 0.08809,
+        "Volume": 561452.0
+    },
+    {
+        "Timestamp": 1789789800000,
+        "Open": 0.08809,
+        "High": 0.0881,
+        "Low": 0.08802,
+        "Close": 0.08808,
+        "Volume": 326449.0
+    },
+    {
+        "Timestamp": 1789790100000,
+        "Open": 0.08808,
+        "High": 0.08816,
+        "Low": 0.08803,
+        "Close": 0.08804,
+        "Volume": 129400.0
+    },
+    {
+        "Timestamp": 1789790400000,
+        "Open": 0.08804,
+        "High": 0.08812,
+        "Low": 0.08803,
+        "Close": 0.08808,
+        "Volume": 154644.0
+    },
+    {
+        "Timestamp": 1789790700000,
+        "Open": 0.08808,
+        "High": 0.08824,
+        "Low": 0.08804,
+        "Close": 0.08822,
+        "Volume": 810991.0
+    },
+    {
+        "Timestamp": 1789791000000,
+        "Open": 0.08822,
+        "High": 0.0884,
+        "Low": 0.08821,
+        "Close": 0.08832,
+        "Volume": 508514.0
+    },
+    {
+        "Timestamp": 1789791300000,
+        "Open": 0.08832,
+        "High": 0.08833,
+        "Low": 0.08802,
+        "Close": 0.08803,
+        "Volume": 414706.0
+    },
+    {
+        "Timestamp": 1789791600000,
+        "Open": 0.08803,
+        "High": 0.08814,
+        "Low": 0.08786,
+        "Close": 0.08791,
+        "Volume": 126872.0
+    },
+    {
+        "Timestamp": 1789791900000,
+        "Open": 0.08791,
+        "High": 0.08791,
+        "Low": 0.08779,
+        "Close": 0.08779,
+        "Volume": 183222.0
+    },
+    {
+        "Timestamp": 1789792200000,
+        "Open": 0.08779,
+        "High": 0.08779,
+        "Low": 0.0874,
+        "Close": 0.08753,
+        "Volume": 806133.0
+    },
+    {
+        "Timestamp": 1789792500000,
+        "Open": 0.08753,
+        "High": 0.08772,
+        "Low": 0.08735,
+        "Close": 0.08741,
+        "Volume": 840721.0
+    },
+    {
+        "Timestamp": 1789792800000,
+        "Open": 0.08741,
+        "High": 0.08752,
+        "Low": 0.08732,
+        "Close": 0.08738,
+        "Volume": 334084.0
+    },
+    {
+        "Timestamp": 1789793100000,
+        "Open": 0.08738,
+        "High": 0.0874,
+        "Low": 0.08721,
+        "Close": 0.08733,
+        "Volume": 1030288.0
+    },
+    {
+        "Timestamp": 1789793400000,
+        "Open": 0.08733,
+        "High": 0.08744,
+        "Low": 0.08733,
+        "Close": 0.08741,
+        "Volume": 365718.0
+    },
+    {
+        "Timestamp": 1789793700000,
+        "Open": 0.08741,
+        "High": 0.08749,
+        "Low": 0.0874,
+        "Close": 0.08746,
+        "Volume": 101424.0
+    },
+    {
+        "Timestamp": 1789794000000,
+        "Open": 0.08746,
+        "High": 0.08756,
+        "Low": 0.08742,
+        "Close": 0.08756,
+        "Volume": 112267.0
+    },
+    {
+        "Timestamp": 1789794300000,
+        "Open": 0.08756,
+        "High": 0.08777,
+        "Low": 0.08754,
+        "Close": 0.08775,
+        "Volume": 541771.0
+    },
+    {
+        "Timestamp": 1789794600000,
+        "Open": 0.08775,
+        "High": 0.08776,
+        "Low": 0.08763,
+        "Close": 0.08773,
+        "Volume": 82249.0
+    },
+    {
+        "Timestamp": 1789794900000,
+        "Open": 0.08773,
+        "High": 0.08784,
+        "Low": 0.08759,
+        "Close": 0.08782,
+        "Volume": 134421.0
+    },
+    {
+        "Timestamp": 1789795200000,
+        "Open": 0.08782,
+        "High": 0.08786,
+        "Low": 0.08772,
+        "Close": 0.08784,
+        "Volume": 105319.0
+    },
+    {
+        "Timestamp": 1789795500000,
+        "Open": 0.08784,
+        "High": 0.08795,
+        "Low": 0.08771,
+        "Close": 0.08771,
+        "Volume": 110820.0
+    },
+    {
+        "Timestamp": 1789795800000,
+        "Open": 0.08771,
+        "High": 0.08782,
+        "Low": 0.08769,
+        "Close": 0.08779,
+        "Volume": 86572.0
+    },
+    {
+        "Timestamp": 1789796100000,
+        "Open": 0.08779,
+        "High": 0.08791,
+        "Low": 0.08774,
+        "Close": 0.08788,
+        "Volume": 254204.0
+    },
+    {
+        "Timestamp": 1789796400000,
+        "Open": 0.08788,
+        "High": 0.08788,
+        "Low": 0.08754,
+        "Close": 0.08756,
+        "Volume": 447644.0
+    },
+    {
+        "Timestamp": 1789796700000,
+        "Open": 0.08756,
+        "High": 0.08765,
+        "Low": 0.08749,
+        "Close": 0.0875,
+        "Volume": 347078.0
+    },
+    {
+        "Timestamp": 1789797000000,
+        "Open": 0.0875,
+        "High": 0.08766,
+        "Low": 0.0875,
+        "Close": 0.08761,
+        "Volume": 506859.0
+    },
+    {
+        "Timestamp": 1789797300000,
+        "Open": 0.08761,
+        "High": 0.08763,
+        "Low": 0.08743,
+        "Close": 0.08747,
+        "Volume": 282301.0
+    },
+    {
+        "Timestamp": 1789797600000,
+        "Open": 0.08747,
+        "High": 0.08752,
+        "Low": 0.08724,
+        "Close": 0.08728,
+        "Volume": 583751.0
+    },
+    {
+        "Timestamp": 1789797900000,
+        "Open": 0.08728,
+        "High": 0.08752,
+        "Low": 0.08727,
+        "Close": 0.08734,
+        "Volume": 313882.0
+    },
+    {
+        "Timestamp": 1789798200000,
+        "Open": 0.08734,
+        "High": 0.08739,
+        "Low": 0.0872,
+        "Close": 0.08726,
+        "Volume": 349991.0
+    },
+    {
+        "Timestamp": 1789798500000,
+        "Open": 0.08726,
+        "High": 0.08737,
+        "Low": 0.08721,
+        "Close": 0.08722,
+        "Volume": 322769.0
+    },
+    {
+        "Timestamp": 1789798800000,
+        "Open": 0.08722,
+        "High": 0.08723,
+        "Low": 0.08706,
+        "Close": 0.08706,
+        "Volume": 181732.0
+    },
+    {
+        "Timestamp": 1789799100000,
+        "Open": 0.08706,
+        "High": 0.08706,
+        "Low": 0.08683,
+        "Close": 0.08701,
+        "Volume": 1047182.0
+    },
+    {
+        "Timestamp": 1789799400000,
+        "Open": 0.08701,
+        "High": 0.08716,
+        "Low": 0.08697,
+        "Close": 0.08716,
+        "Volume": 777594.0
+    },
+    {
+        "Timestamp": 1789799700000,
+        "Open": 0.08716,
+        "High": 0.08738,
+        "Low": 0.08716,
+        "Close": 0.08736,
+        "Volume": 321338.0
+    },
+    {
+        "Timestamp": 1789800000000,
+        "Open": 0.08736,
+        "High": 0.08737,
+        "Low": 0.08727,
+        "Close": 0.08731,
+        "Volume": 84563.0
+    },
+    {
+        "Timestamp": 1789800300000,
+        "Open": 0.08731,
+        "High": 0.08732,
+        "Low": 0.08717,
+        "Close": 0.08719,
+        "Volume": 374676.0
+    },
+    {
+        "Timestamp": 1789800600000,
+        "Open": 0.08719,
+        "High": 0.08722,
+        "Low": 0.08711,
+        "Close": 0.08712,
+        "Volume": 111504.0
+    },
+    {
+        "Timestamp": 1789800900000,
+        "Open": 0.08712,
+        "High": 0.08716,
+        "Low": 0.0871,
+        "Close": 0.0871,
+        "Volume": 203161.0
+    },
+    {
+        "Timestamp": 1789801200000,
+        "Open": 0.0871,
+        "High": 0.08716,
+        "Low": 0.08709,
+        "Close": 0.08711,
+        "Volume": 133052.0
+    },
+    {
+        "Timestamp": 1789801500000,
+        "Open": 0.08711,
+        "High": 0.08725,
+        "Low": 0.08706,
+        "Close": 0.08724,
+        "Volume": 87508.0
+    },
+    {
+        "Timestamp": 1789801800000,
+        "Open": 0.08724,
+        "High": 0.08728,
+        "Low": 0.08718,
+        "Close": 0.08719,
+        "Volume": 208796.0
+    },
+    {
+        "Timestamp": 1789802100000,
+        "Open": 0.08719,
+        "High": 0.08733,
+        "Low": 0.08718,
+        "Close": 0.08726,
+        "Volume": 258143.0
+    },
+    {
+        "Timestamp": 1789802400000,
+        "Open": 0.08726,
+        "High": 0.08726,
+        "Low": 0.08708,
+        "Close": 0.08708,
+        "Volume": 250070.0
+    },
+    {
+        "Timestamp": 1789802700000,
+        "Open": 0.08708,
+        "High": 0.08715,
+        "Low": 0.08707,
+        "Close": 0.08713,
+        "Volume": 72643.0
+    },
+    {
+        "Timestamp": 1789803000000,
+        "Open": 0.08713,
+        "High": 0.08718,
+        "Low": 0.08704,
+        "Close": 0.08706,
+        "Volume": 152639.0
+    },
+    {
+        "Timestamp": 1789803300000,
+        "Open": 0.08706,
+        "High": 0.08706,
+        "Low": 0.08678,
+        "Close": 0.08681,
+        "Volume": 257742.0
+    },
+    {
+        "Timestamp": 1789803600000,
+        "Open": 0.08681,
+        "High": 0.08685,
+        "Low": 0.08675,
+        "Close": 0.08675,
+        "Volume": 239245.0
+    },
+    {
+        "Timestamp": 1789803900000,
+        "Open": 0.08675,
+        "High": 0.08681,
+        "Low": 0.08654,
+        "Close": 0.08655,
+        "Volume": 805136.0
+    },
+    {
+        "Timestamp": 1789804200000,
+        "Open": 0.08655,
+        "High": 0.08678,
+        "Low": 0.0865,
+        "Close": 0.08678,
+        "Volume": 697428.0
+    },
+    {
+        "Timestamp": 1789804500000,
+        "Open": 0.08678,
+        "High": 0.08686,
+        "Low": 0.0867,
+        "Close": 0.0867,
+        "Volume": 439039.0
+    },
+    {
+        "Timestamp": 1789804800000,
+        "Open": 0.0867,
+        "High": 0.08674,
+        "Low": 0.08652,
+        "Close": 0.08672,
+        "Volume": 1428669.0
+    },
+    {
+        "Timestamp": 1789805100000,
+        "Open": 0.08672,
+        "High": 0.08709,
+        "Low": 0.08672,
+        "Close": 0.08708,
+        "Volume": 389569.0
+    },
+    {
+        "Timestamp": 1789805400000,
+        "Open": 0.08708,
+        "High": 0.08718,
+        "Low": 0.08704,
+        "Close": 0.08717,
+        "Volume": 185351.0
+    },
+    {
+        "Timestamp": 1789805700000,
+        "Open": 0.08717,
+        "High": 0.08728,
+        "Low": 0.08713,
+        "Close": 0.08726,
+        "Volume": 327566.0
+    },
+    {
+        "Timestamp": 1789806000000,
+        "Open": 0.08726,
+        "High": 0.08761,
+        "Low": 0.0872,
+        "Close": 0.08721,
+        "Volume": 1499839.0
+    },
+    {
+        "Timestamp": 1789806300000,
+        "Open": 0.08721,
+        "High": 0.08725,
+        "Low": 0.08714,
+        "Close": 0.08725,
+        "Volume": 249518.0
+    },
+    {
+        "Timestamp": 1789806600000,
+        "Open": 0.08725,
+        "High": 0.08738,
+        "Low": 0.08725,
+        "Close": 0.08738,
+        "Volume": 235364.0
+    },
+    {
+        "Timestamp": 1789806900000,
+        "Open": 0.08738,
+        "High": 0.0875,
+        "Low": 0.08732,
+        "Close": 0.08742,
+        "Volume": 405431.0
+    },
+    {
+        "Timestamp": 1789807200000,
+        "Open": 0.08742,
+        "High": 0.0875,
+        "Low": 0.08738,
+        "Close": 0.0874,
+        "Volume": 181507.0
+    },
+    {
+        "Timestamp": 1789807500000,
+        "Open": 0.0874,
+        "High": 0.08744,
+        "Low": 0.08732,
+        "Close": 0.08736,
+        "Volume": 132463.0
+    },
+    {
+        "Timestamp": 1789807800000,
+        "Open": 0.08736,
+        "High": 0.0874,
+        "Low": 0.08733,
+        "Close": 0.08738,
+        "Volume": 109551.0
+    },
+    {
+        "Timestamp": 1789808100000,
+        "Open": 0.08738,
+        "High": 0.08738,
+        "Low": 0.08727,
+        "Close": 0.08731,
+        "Volume": 111406.0
+    },
+    {
+        "Timestamp": 1789808400000,
+        "Open": 0.08731,
+        "High": 0.08739,
+        "Low": 0.08727,
+        "Close": 0.08737,
+        "Volume": 208215.0
+    },
+    {
+        "Timestamp": 1789808700000,
+        "Open": 0.08737,
+        "High": 0.08744,
+        "Low": 0.0873,
+        "Close": 0.08732,
+        "Volume": 560449.0
+    },
+    {
+        "Timestamp": 1789809000000,
+        "Open": 0.08732,
+        "High": 0.08732,
+        "Low": 0.08724,
+        "Close": 0.08729,
+        "Volume": 487537.0
+    },
+    {
+        "Timestamp": 1789809300000,
+        "Open": 0.08729,
+        "High": 0.08729,
+        "Low": 0.08722,
+        "Close": 0.08729,
+        "Volume": 195306.0
+    },
+    {
+        "Timestamp": 1789809600000,
+        "Open": 0.08729,
+        "High": 0.08747,
+        "Low": 0.08729,
+        "Close": 0.08743,
+        "Volume": 246340.0
+    },
+    {
+        "Timestamp": 1789809900000,
+        "Open": 0.08743,
+        "High": 0.08743,
+        "Low": 0.08731,
+        "Close": 0.08731,
+        "Volume": 185251.0
+    },
+    {
+        "Timestamp": 1789810200000,
+        "Open": 0.08731,
+        "High": 0.08734,
+        "Low": 0.08697,
+        "Close": 0.087,
+        "Volume": 1261341.0
+    },
+    {
+        "Timestamp": 1789810500000,
+        "Open": 0.087,
+        "High": 0.08702,
+        "Low": 0.08684,
+        "Close": 0.08696,
+        "Volume": 911792.0
+    },
+    {
+        "Timestamp": 1789810800000,
+        "Open": 0.08696,
+        "High": 0.08711,
+        "Low": 0.08693,
+        "Close": 0.0871,
+        "Volume": 209342.0
+    },
+    {
+        "Timestamp": 1789811100000,
+        "Open": 0.0871,
+        "High": 0.08728,
+        "Low": 0.0871,
+        "Close": 0.08728,
+        "Volume": 255874.0
+    },
+    {
+        "Timestamp": 1789811400000,
+        "Open": 0.08728,
+        "High": 0.08734,
+        "Low": 0.08719,
+        "Close": 0.08732,
+        "Volume": 397578.0
+    },
+    {
+        "Timestamp": 1789811700000,
+        "Open": 0.08732,
+        "High": 0.08734,
+        "Low": 0.08726,
+        "Close": 0.08726,
+        "Volume": 72444.0
+    },
+    {
+        "Timestamp": 1789812000000,
+        "Open": 0.08726,
+        "High": 0.08732,
+        "Low": 0.08724,
+        "Close": 0.08726,
+        "Volume": 226217.0
+    },
+    {
+        "Timestamp": 1789812300000,
+        "Open": 0.08726,
+        "High": 0.08731,
+        "Low": 0.08722,
+        "Close": 0.08729,
+        "Volume": 201268.0
+    },
+    {
+        "Timestamp": 1789812600000,
+        "Open": 0.08729,
+        "High": 0.08737,
+        "Low": 0.08728,
+        "Close": 0.08736,
+        "Volume": 165177.0
+    },
+    {
+        "Timestamp": 1789812900000,
+        "Open": 0.08736,
+        "High": 0.0874,
+        "Low": 0.08731,
+        "Close": 0.0874,
+        "Volume": 44170.0
+    },
+    {
+        "Timestamp": 1789813200000,
+        "Open": 0.0874,
+        "High": 0.08764,
+        "Low": 0.08738,
+        "Close": 0.08759,
+        "Volume": 416477.0
+    },
+    {
+        "Timestamp": 1789813500000,
+        "Open": 0.08759,
+        "High": 0.08775,
+        "Low": 0.08757,
+        "Close": 0.08774,
+        "Volume": 191038.0
+    },
+    {
+        "Timestamp": 1789813800000,
+        "Open": 0.08774,
+        "High": 0.08805,
+        "Low": 0.08774,
+        "Close": 0.08801,
+        "Volume": 540948.0
+    },
+    {
+        "Timestamp": 1789814100000,
+        "Open": 0.08801,
+        "High": 0.08802,
+        "Low": 0.08776,
+        "Close": 0.08781,
+        "Volume": 718937.0
+    },
+    {
+        "Timestamp": 1789814400000,
+        "Open": 0.08781,
+        "High": 0.08789,
+        "Low": 0.08776,
+        "Close": 0.08783,
+        "Volume": 679644.0
+    },
+    {
+        "Timestamp": 1789814700000,
+        "Open": 0.08783,
+        "High": 0.08785,
+        "Low": 0.08772,
+        "Close": 0.08783,
+        "Volume": 945934.0
+    },
+    {
+        "Timestamp": 1789815000000,
+        "Open": 0.08783,
+        "High": 0.08796,
+        "Low": 0.0878,
+        "Close": 0.08796,
+        "Volume": 330084.0
+    },
+    {
+        "Timestamp": 1789815300000,
+        "Open": 0.08796,
+        "High": 0.08799,
+        "Low": 0.08765,
+        "Close": 0.08765,
+        "Volume": 723879.0
+    },
+    {
+        "Timestamp": 1789815600000,
+        "Open": 0.08765,
+        "High": 0.08809,
+        "Low": 0.08765,
+        "Close": 0.08807,
+        "Volume": 348121.0
+    },
+    {
+        "Timestamp": 1789815900000,
+        "Open": 0.08807,
+        "High": 0.08833,
+        "Low": 0.08807,
+        "Close": 0.08828,
+        "Volume": 576436.0
+    },
+    {
+        "Timestamp": 1789816200000,
+        "Open": 0.08828,
+        "High": 0.08829,
+        "Low": 0.08806,
+        "Close": 0.08808,
+        "Volume": 629251.0
+    },
+    {
+        "Timestamp": 1789816500000,
+        "Open": 0.08808,
+        "High": 0.0883,
+        "Low": 0.08801,
+        "Close": 0.08818,
+        "Volume": 561744.0
+    },
+    {
+        "Timestamp": 1789816800000,
+        "Open": 0.08818,
+        "High": 0.08841,
+        "Low": 0.08818,
+        "Close": 0.08839,
+        "Volume": 462205.0
+    },
+    {
+        "Timestamp": 1789817100000,
+        "Open": 0.08839,
+        "High": 0.0884,
+        "Low": 0.08811,
+        "Close": 0.08814,
+        "Volume": 576089.0
+    },
+    {
+        "Timestamp": 1789817400000,
+        "Open": 0.08814,
+        "High": 0.08824,
+        "Low": 0.08802,
+        "Close": 0.08818,
+        "Volume": 1783264.0
+    },
+    {
+        "Timestamp": 1789817700000,
+        "Open": 0.08818,
+        "High": 0.08824,
+        "Low": 0.0881,
+        "Close": 0.08822,
+        "Volume": 181930.0
+    },
+    {
+        "Timestamp": 1789818000000,
+        "Open": 0.08822,
+        "High": 0.08825,
+        "Low": 0.08817,
+        "Close": 0.08825,
+        "Volume": 996214.0
+    },
+    {
+        "Timestamp": 1789818300000,
+        "Open": 0.08825,
+        "High": 0.08834,
+        "Low": 0.08823,
+        "Close": 0.08834,
+        "Volume": 98704.0
+    },
+    {
+        "Timestamp": 1789818600000,
+        "Open": 0.08834,
+        "High": 0.08837,
+        "Low": 0.08829,
+        "Close": 0.08833,
+        "Volume": 177102.0
+    },
+    {
+        "Timestamp": 1789818900000,
+        "Open": 0.08833,
+        "High": 0.08846,
+        "Low": 0.08832,
+        "Close": 0.08841,
+        "Volume": 500984.0
+    },
+    {
+        "Timestamp": 1789819200000,
+        "Open": 0.08841,
+        "High": 0.08854,
+        "Low": 0.08836,
+        "Close": 0.08851,
+        "Volume": 904961.0
+    },
+    {
+        "Timestamp": 1789819500000,
+        "Open": 0.08851,
+        "High": 0.08866,
+        "Low": 0.08841,
+        "Close": 0.08842,
+        "Volume": 724375.0
+    },
+    {
+        "Timestamp": 1789819800000,
+        "Open": 0.08842,
+        "High": 0.08852,
+        "Low": 0.08833,
+        "Close": 0.08839,
+        "Volume": 1260080.0
+    },
+    {
+        "Timestamp": 1789820100000,
+        "Open": 0.08839,
+        "High": 0.08855,
+        "Low": 0.0883,
+        "Close": 0.0883,
+        "Volume": 472928.0
+    },
+    {
+        "Timestamp": 1789820400000,
+        "Open": 0.0883,
+        "High": 0.0883,
+        "Low": 0.08811,
+        "Close": 0.08811,
+        "Volume": 205594.0
+    },
+    {
+        "Timestamp": 1789820700000,
+        "Open": 0.08811,
+        "High": 0.08832,
+        "Low": 0.08811,
+        "Close": 0.08818,
+        "Volume": 289177.0
+    },
+    {
+        "Timestamp": 1789821000000,
+        "Open": 0.08818,
+        "High": 0.08829,
+        "Low": 0.08817,
+        "Close": 0.08827,
+        "Volume": 127060.0
+    },
+    {
+        "Timestamp": 1789821300000,
+        "Open": 0.08827,
+        "High": 0.0883,
+        "Low": 0.08812,
+        "Close": 0.08815,
+        "Volume": 152228.0
+    },
+    {
+        "Timestamp": 1789821600000,
+        "Open": 0.08815,
+        "High": 0.0883,
+        "Low": 0.08814,
+        "Close": 0.08825,
+        "Volume": 443328.0
+    },
+    {
+        "Timestamp": 1789821900000,
+        "Open": 0.08825,
+        "High": 0.08826,
+        "Low": 0.08801,
+        "Close": 0.08826,
+        "Volume": 864249.0
+    },
+    {
+        "Timestamp": 1789822200000,
+        "Open": 0.08826,
+        "High": 0.08867,
+        "Low": 0.08825,
+        "Close": 0.08858,
+        "Volume": 1146851.0
+    },
+    {
+        "Timestamp": 1789822500000,
+        "Open": 0.08858,
+        "High": 0.089,
+        "Low": 0.08852,
+        "Close": 0.08899,
+        "Volume": 1287627.0
+    },
+    {
+        "Timestamp": 1789822800000,
+        "Open": 0.08899,
+        "High": 0.08916,
+        "Low": 0.0888,
+        "Close": 0.08913,
+        "Volume": 2376807.0
+    },
+    {
+        "Timestamp": 1789823100000,
+        "Open": 0.08913,
+        "High": 0.08922,
+        "Low": 0.08862,
+        "Close": 0.08875,
+        "Volume": 2621878.0
+    },
+    {
+        "Timestamp": 1789823400000,
+        "Open": 0.08875,
+        "High": 0.089,
+        "Low": 0.08861,
+        "Close": 0.089,
+        "Volume": 1563568.0
+    },
+    {
+        "Timestamp": 1789823700000,
+        "Open": 0.089,
+        "High": 0.08988,
+        "Low": 0.08898,
+        "Close": 0.08943,
+        "Volume": 3625457.0
+    },
+    {
+        "Timestamp": 1789824000000,
+        "Open": 0.08943,
+        "High": 0.08945,
+        "Low": 0.08893,
+        "Close": 0.0891,
+        "Volume": 1611274.0
+    },
+    {
+        "Timestamp": 1789824300000,
+        "Open": 0.0891,
+        "High": 0.08911,
+        "Low": 0.08862,
+        "Close": 0.08865,
+        "Volume": 1033498.0
+    },
+    {
+        "Timestamp": 1789824600000,
+        "Open": 0.08865,
+        "High": 0.08903,
+        "Low": 0.08847,
+        "Close": 0.08895,
+        "Volume": 1607283.0
+    },
+    {
+        "Timestamp": 1789824900000,
+        "Open": 0.08895,
+        "High": 0.08899,
+        "Low": 0.08881,
+        "Close": 0.08883,
+        "Volume": 292323.0
+    },
+    {
+        "Timestamp": 1789825200000,
+        "Open": 0.08883,
+        "High": 0.0889,
+        "Low": 0.08863,
+        "Close": 0.08869,
+        "Volume": 470363.0
+    },
+    {
+        "Timestamp": 1789825500000,
+        "Open": 0.08869,
+        "High": 0.08883,
+        "Low": 0.08865,
+        "Close": 0.08878,
+        "Volume": 544358.0
+    },
+    {
+        "Timestamp": 1789825800000,
+        "Open": 0.08878,
+        "High": 0.08878,
+        "Low": 0.0886,
+        "Close": 0.08875,
+        "Volume": 802397.0
+    },
+    {
+        "Timestamp": 1789826100000,
+        "Open": 0.08875,
+        "High": 0.08891,
+        "Low": 0.08865,
+        "Close": 0.08883,
+        "Volume": 589093.0
+    },
+    {
+        "Timestamp": 1789826400000,
+        "Open": 0.08883,
+        "High": 0.08914,
+        "Low": 0.08877,
+        "Close": 0.08907,
+        "Volume": 315482.0
+    },
+    {
+        "Timestamp": 1789826700000,
+        "Open": 0.08907,
+        "High": 0.08912,
+        "Low": 0.08894,
+        "Close": 0.08896,
+        "Volume": 308654.0
+    },
+    {
+        "Timestamp": 1789827000000,
+        "Open": 0.08896,
+        "High": 0.08901,
+        "Low": 0.08885,
+        "Close": 0.08896,
+        "Volume": 676102.0
+    },
+    {
+        "Timestamp": 1789827300000,
+        "Open": 0.08896,
+        "High": 0.08949,
+        "Low": 0.08896,
+        "Close": 0.08948,
+        "Volume": 1222817.0
+    },
+    {
+        "Timestamp": 1789827600000,
+        "Open": 0.08948,
+        "High": 0.08979,
+        "Low": 0.08947,
+        "Close": 0.08979,
+        "Volume": 1755088.0
+    },
+    {
+        "Timestamp": 1789827900000,
+        "Open": 0.08979,
+        "High": 0.08985,
+        "Low": 0.08957,
+        "Close": 0.08964,
+        "Volume": 2000859.0
+    },
+    {
+        "Timestamp": 1789828200000,
+        "Open": 0.08964,
+        "High": 0.08987,
+        "Low": 0.08936,
+        "Close": 0.08939,
+        "Volume": 1236840.0
+    },
+    {
+        "Timestamp": 1789828500000,
+        "Open": 0.08939,
+        "High": 0.08945,
+        "Low": 0.08904,
+        "Close": 0.08907,
+        "Volume": 1110616.0
+    },
+    {
+        "Timestamp": 1789828800000,
+        "Open": 0.08907,
+        "High": 0.08932,
+        "Low": 0.08905,
+        "Close": 0.0892,
+        "Volume": 254741.0
+    },
+    {
+        "Timestamp": 1789829100000,
+        "Open": 0.0892,
+        "High": 0.08932,
+        "Low": 0.08919,
+        "Close": 0.08932,
+        "Volume": 75406.0
+    }
+]

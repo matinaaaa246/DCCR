@@ -1,0 +1,24 @@
+### 1. MARKET STRUCTURE (SMC)
+* Dominant Bias: Bearish (Internal) / Bullish (External)
+* External Structure: Last major BOS bullish at 76098.65 (1789526100000) broken at 76274.93 (1789558800000). External bullish structure remains valid above 75354.34 (1789547100000). Failure to break 76303.15 (1789499700000) creates a potential double-top / liquidity sweep.
+* Internal Structure: Bearish since 76299.22 (1789559400000). Sequence of lower highs (76297.59, 76043.11, 76027.08, 75880.38) and lower lows (75796.77, 75707.84, 75683.15, 75651.12, 75591.21). Bearish BOS confirmed on break below 75707.84.
+
+### 2. LIQUIDITY & INDUCEMENT (ENGINEERING)
+* Swept Liquidity: BSL at 76297.59/76274.93 swept by 76299.22 (1789559400000). SSL at 75796.77 swept at 1789563600000 (low 75707.84). Recent SSL at 75595.15 swept at 1789566000000 (low 75591.21).
+* Un-swept Liquidity (Targets): BSL resting at 76299.22, 76303.15, 77340.73. SSL resting below 75354.34, 75142.92, 74965.83.
+* Inducement (IDM): Yes, IDM at 75796.77 (1789561800000 low) created and swept at 1789563600000. New IDM at 76043.11 (1789563000000 high) remains un-swept.
+
+### 3. POINTS OF INTEREST (POIs) & IMBALANCE
+* Primary POI: Supply Order Block 75969.21 – 76043.11 (1789563000000–1789563300000). Unmitigated bearish OB that initiated the internal BOS.
+* Imbalance (FVG): Bearish FVG 75880.38 – 75910.22 (unmitigated portion, below Primary POI). Bullish FVG 75580.87 – 75624.65 aligns with demand OB 75595.15 – 75667.43.
+
+### 4. PRICE ACTION CONFIRMATION (APPROACH)
+* Approach Behavior: Current approach to demand POI is an impulsive drop from 76299.22, showing exhaustion at 75591.21. Approach to supply POI (if retraced) would be corrective.
+* Reaction: At 75591.21, price formed a bullish engulfing candle (1789566000000) after sweeping SSL, with a rejection wick. No rejection yet at supply POI.
+
+### 5. CONFLUENCE WEIGHTING
+* Bullish Confluences: External structure bullish above 75354.34; 78.6% retracement of 75354.34–76299.22 leg; demand OB 75595.15–75667.43; bullish FVG 75580.87–75624.65; recent SSL sweep at 75591.21; bullish engulfing candle.
+* Bearish Confluences: Internal structure bearish with lower highs/lows; failed break of 76303.15; unmitigated supply OB 75969.21–76043.11; bearish FVG 75880.38–75910.22; un-swept SSL below 75354.34.
+
+### 6. INVALIDATION LEVELS
+* Structural Failure: External bullish bias invalidated below 75354.34. Internal bearish bias invalidated above 76043.11 (full reversal above 76299.22).

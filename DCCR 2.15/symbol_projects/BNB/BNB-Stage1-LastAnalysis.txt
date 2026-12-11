@@ -1,0 +1,24 @@
+### 1. MARKET STRUCTURE (SMC)
+* Dominant Bias: Bearish
+* External Structure: Last major BOS bearish on break below 707.60; price extended to 704.45. Sequence of lower highs: 724.93 → 724.72 → 722.52 → 715.74.
+* Internal Structure: Minor bullish CHoCH after break above 712.82 during rally to 715.74; subsequent decline to 710.25 broke minor low 712.13, shifting internal structure back to bearish. Current minor swing behavior: bearish with corrective bounce.
+
+### 2. LIQUIDITY & INDUCEMENT (ENGINEERING)
+* Swept Liquidity: Recent SSL at 711.15 and 710.65 swept by low 710.25. Earlier SSL at 707.60 swept by 704.45. BSL at 715.43/715.74 swept during rally to 715.74.
+* Un-swept Liquidity (Targets): Major SSL at 704.45. BSL at 715.74, 722.52, and 724.93.
+* Inducement (IDM): Yes, minor SSL at 711.15 was swept by 710.25, inducing sellers before current bounce.
+
+### 3. POINTS OF INTEREST (POIs) & IMBALANCE
+* Primary POI: Unmitigated bearish Order Block / Supply Zone at 714.69 - 715.80 (body/high of bearish candle at 1789559100000).
+* Imbalance (FVG): Nearest unmitigated bearish FVG at 716.11 - 716.65; aligns with and extends the POI into a combined supply area of 714.69 - 716.65.
+
+### 4. PRICE ACTION CONFIRMATION (APPROACH)
+* Approach Behavior: Move from 715.74 to 710.25 was impulsive (strong bearish candles, high volume). Current bounce to 711.59 is corrective (small candles, declining volume). A rally into the POI would likely be corrective.
+* Reaction: At recent low 710.25, bullish candle (ts 1789566000000) rejected the low. No significant reaction at the POI yet.
+
+### 5. CONFLUENCE WEIGHTING
+* Bullish Confluences: Recent SSL sweep at 710.25; bullish rejection candle; earlier internal CHoCH; potential retracement to fill FVG.
+* Bearish Confluences: External bearish structure; major BOS below 707.60; unmitigated supply zone above; corrective bounce; high volume on down moves; lower highs.
+
+### 6. INVALIDATION LEVELS
+* Structural Failure: Break above 722.52 invalidates external bearish bias. Break above 715.74 invalidates immediate internal bearish continuation.
